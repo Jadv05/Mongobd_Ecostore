@@ -1,0 +1,1802 @@
+[
+  {
+    "nombre": "Toalla de algodón orgánico 1",
+    "categoria": "Movilidad verde",
+    "precio": 89729,
+    "stock": 192,
+    "proveedor": "EcoMundo Ltda.",
+    "valoracion": 4.1,
+    "fecha_ingreso": "2025-01-09",
+    "caracteristicas": {
+      "color": "beige",
+      "material": "bioplástico",
+      "biodegradable": false
+    },
+    "descuento": {
+      "activo": true,
+      "porcentaje": 1
+    }
+  },
+  {
+    "nombre": "Cepillo dental 2",
+    "categoria": "Cocina sostenible",
+    "precio": 137146,
+    "stock": 321,
+    "proveedor": "EcoProveedores S.A.",
+    "valoracion": 3.7,
+    "fecha_ingreso": "2025-08-14",
+    "caracteristicas": {
+      "color": "beige",
+      "material": "acero inoxidable",
+      "biodegradable": false
+    },
+    "descuento": {
+      "activo": true,
+      "porcentaje": 6
+    }
+  },
+  {
+    "nombre": "Bicicleta eléctrica 3",
+    "categoria": "Higiene personal",
+    "precio": 70907,
+    "stock": 106,
+    "proveedor": "GreenPlanet SAS",
+    "valoracion": 4.4,
+    "fecha_ingreso": "2025-10-04",
+    "caracteristicas": {
+      "color": "plateado",
+      "material": "bioplástico",
+      "biodegradable": true
+    },
+    "descuento": {
+      "activo": false,
+      "porcentaje": 20
+    }
+  },
+  {
+    "nombre": "Bicicleta eléctrica 4",
+    "categoria": "Higiene personal",
+    "precio": 102415,
+    "stock": 135,
+    "proveedor": "EcoMundo Ltda.",
+    "valoracion": 4.6,
+    "fecha_ingreso": "2025-08-06",
+    "caracteristicas": {
+      "color": "marrón",
+      "material": "bambú",
+      "biodegradable": false
+    },
+    "descuento": {
+      "activo": false,
+      "porcentaje": 3
+    }
+  },
+  {
+    "nombre": "Botella reutilizable 5",
+    "categoria": "Movilidad verde",
+    "precio": 119493,
+    "stock": 85,
+    "proveedor": "EcoMundo Ltda.",
+    "valoracion": 3.6,
+    "fecha_ingreso": "2025-08-12",
+    "caracteristicas": {
+      "color": "marrón",
+      "material": "acero inoxidable",
+      "biodegradable": false
+    },
+    "descuento": {
+      "activo": false,
+      "porcentaje": 18
+    }
+  },
+  {
+    "nombre": "Cuaderno reciclado 6",
+    "categoria": "Higiene personal",
+    "precio": 103470,
+    "stock": 104,
+    "proveedor": "GreenPlanet SAS",
+    "valoracion": 4.9,
+    "fecha_ingreso": "2025-03-13",
+    "caracteristicas": {
+      "color": "azul",
+      "material": "acero inoxidable",
+      "biodegradable": true
+    },
+    "descuento": {
+      "activo": false,
+      "porcentaje": 9
+    }
+  },
+  {
+    "nombre": "Botella reutilizable 7",
+    "categoria": "Hogar sostenible",
+    "precio": 133573,
+    "stock": 294,
+    "proveedor": "EcoProveedores S.A.",
+    "valoracion": 4.5,
+    "fecha_ingreso": "2025-03-03",
+    "caracteristicas": {
+      "color": "plateado",
+      "material": "bioplástico",
+      "biodegradable": false
+    },
+    "descuento": {
+      "activo": false,
+      "porcentaje": 6
+    }
+  },
+  {
+    "nombre": "Cepillo dental 8",
+    "categoria": "Oficina ecológica",
+    "precio": 22868,
+    "stock": 65,
+    "proveedor": "VidaVerde Co.",
+    "valoracion": 4.4,
+    "fecha_ingreso": "2025-07-08",
+    "caracteristicas": {
+      "color": "verde",
+      "material": "bambú",
+      "biodegradable": true
+    },
+    "descuento": {
+      "activo": true,
+      "porcentaje": 8
+    }
+  },
+  {
+    "nombre": "Bolsa ecológica 9",
+    "categoria": "Hogar sostenible",
+    "precio": 46309,
+    "stock": 258,
+    "proveedor": "EcoProveedores S.A.",
+    "valoracion": 3.6,
+    "fecha_ingreso": "2025-08-19",
+    "caracteristicas": {
+      "color": "beige",
+      "material": "algodón orgánico",
+      "biodegradable": true
+    },
+    "descuento": {
+      "activo": true,
+      "porcentaje": 14
+    }
+  },
+  {
+    "nombre": "Jabón orgánico 10",
+    "categoria": "Hogar sostenible",
+    "precio": 21500,
+    "stock": 120,
+    "proveedor": "EcoProveedores S.A.",
+    "valoracion": 3.8,
+    "fecha_ingreso": "2025-09-30",
+    "caracteristicas": {
+      "color": "blanco",
+      "material": "acero inoxidable",
+      "biodegradable": true
+    },
+    "descuento": {
+      "activo": true,
+      "porcentaje": 0
+    }
+  },
+  {
+    "nombre": "Lámpara solar 11",
+    "categoria": "Cocina sostenible",
+    "precio": 90032,
+    "stock": 16,
+    "proveedor": "VidaVerde Co.",
+    "valoracion": 3.8,
+    "fecha_ingreso": "2025-03-30",
+    "caracteristicas": {
+      "color": "azul",
+      "material": "bambú",
+      "biodegradable": false
+    },
+    "descuento": {
+      "activo": true,
+      "porcentaje": 7
+    }
+  },
+  {
+    "nombre": "Cepillo dental 12",
+    "categoria": "Movilidad verde",
+    "precio": 147290,
+    "stock": 361,
+    "proveedor": "EcoProveedores S.A.",
+    "valoracion": 4.5,
+    "fecha_ingreso": "2025-05-01",
+    "caracteristicas": {
+      "color": "blanco",
+      "material": "vidrio reciclado",
+      "biodegradable": true
+    },
+    "descuento": {
+      "activo": true,
+      "porcentaje": 3
+    }
+  },
+  {
+    "nombre": "Taza térmica 13",
+    "categoria": "Oficina ecológica",
+    "precio": 85042,
+    "stock": 94,
+    "proveedor": "VidaVerde Co.",
+    "valoracion": 4.1,
+    "fecha_ingreso": "2025-10-17",
+    "caracteristicas": {
+      "color": "plateado",
+      "material": "acero inoxidable",
+      "biodegradable": false
+    },
+    "descuento": {
+      "activo": true,
+      "porcentaje": 0
+    }
+  },
+  {
+    "nombre": "Cepillo dental 14",
+    "categoria": "Higiene personal",
+    "precio": 133895,
+    "stock": 426,
+    "proveedor": "GreenPlanet SAS",
+    "valoracion": 4.0,
+    "fecha_ingreso": "2025-10-02",
+    "caracteristicas": {
+      "color": "marrón",
+      "material": "acero inoxidable",
+      "biodegradable": true
+    },
+    "descuento": {
+      "activo": false,
+      "porcentaje": 8
+    }
+  },
+  {
+    "nombre": "Botella reutilizable 15",
+    "categoria": "Cocina sostenible",
+    "precio": 59392,
+    "stock": 47,
+    "proveedor": "NaturalEco Ltda.",
+    "valoracion": 3.6,
+    "fecha_ingreso": "2025-02-03",
+    "caracteristicas": {
+      "color": "plateado",
+      "material": "vidrio reciclado",
+      "biodegradable": true
+    },
+    "descuento": {
+      "activo": false,
+      "porcentaje": 8
+    }
+  },
+  {
+    "nombre": "Bicicleta eléctrica 16",
+    "categoria": "Hogar sostenible",
+    "precio": 32318,
+    "stock": 362,
+    "proveedor": "EcoMundo Ltda.",
+    "valoracion": 3.9,
+    "fecha_ingreso": "2025-01-01",
+    "caracteristicas": {
+      "color": "marrón",
+      "material": "bioplástico",
+      "biodegradable": false
+    },
+    "descuento": {
+      "activo": false,
+      "porcentaje": 13
+    }
+  },
+  {
+    "nombre": "Cepillo dental 17",
+    "categoria": "Cocina sostenible",
+    "precio": 37559,
+    "stock": 179,
+    "proveedor": "EcoProveedores S.A.",
+    "valoracion": 4.0,
+    "fecha_ingreso": "2025-08-20",
+    "caracteristicas": {
+      "color": "blanco",
+      "material": "algodón orgánico",
+      "biodegradable": false
+    },
+    "descuento": {
+      "activo": true,
+      "porcentaje": 18
+    }
+  },
+  {
+    "nombre": "Cuaderno reciclado 18",
+    "categoria": "Movilidad verde",
+    "precio": 130620,
+    "stock": 254,
+    "proveedor": "NaturalEco Ltda.",
+    "valoracion": 4.9,
+    "fecha_ingreso": "2025-05-22",
+    "caracteristicas": {
+      "color": "plateado",
+      "material": "acero inoxidable",
+      "biodegradable": false
+    },
+    "descuento": {
+      "activo": false,
+      "porcentaje": 6
+    }
+  },
+  {
+    "nombre": "Pitillo de acero 19",
+    "categoria": "Oficina ecológica",
+    "precio": 53276,
+    "stock": 9,
+    "proveedor": "NaturalEco Ltda.",
+    "valoracion": 4.8,
+    "fecha_ingreso": "2025-01-25",
+    "caracteristicas": {
+      "color": "beige",
+      "material": "bioplástico",
+      "biodegradable": false
+    },
+    "descuento": {
+      "activo": true,
+      "porcentaje": 11
+    }
+  },
+  {
+    "nombre": "Lámpara solar 20",
+    "categoria": "Higiene personal",
+    "precio": 17514,
+    "stock": 230,
+    "proveedor": "EcoProveedores S.A.",
+    "valoracion": 4.5,
+    "fecha_ingreso": "2025-10-11",
+    "caracteristicas": {
+      "color": "blanco",
+      "material": "vidrio reciclado",
+      "biodegradable": false
+    },
+    "descuento": {
+      "activo": false,
+      "porcentaje": 14
+    }
+  },
+  {
+    "nombre": "Cuaderno reciclado 21",
+    "categoria": "Cocina sostenible",
+    "precio": 21079,
+    "stock": 206,
+    "proveedor": "NaturalEco Ltda.",
+    "valoracion": 3.6,
+    "fecha_ingreso": "2025-09-15",
+    "caracteristicas": {
+      "color": "beige",
+      "material": "algodón orgánico",
+      "biodegradable": false
+    },
+    "descuento": {
+      "activo": false,
+      "porcentaje": 11
+    }
+  },
+  {
+    "nombre": "Toalla de algodón orgánico 22",
+    "categoria": "Cocina sostenible",
+    "precio": 51118,
+    "stock": 207,
+    "proveedor": "NaturalEco Ltda.",
+    "valoracion": 3.6,
+    "fecha_ingreso": "2025-05-10",
+    "caracteristicas": {
+      "color": "azul",
+      "material": "algodón orgánico",
+      "biodegradable": false
+    },
+    "descuento": {
+      "activo": true,
+      "porcentaje": 4
+    }
+  },
+  {
+    "nombre": "Bolsa ecológica 23",
+    "categoria": "Hogar sostenible",
+    "precio": 20456,
+    "stock": 474,
+    "proveedor": "EcoProveedores S.A.",
+    "valoracion": 4.8,
+    "fecha_ingreso": "2025-09-12",
+    "caracteristicas": {
+      "color": "azul",
+      "material": "bioplástico",
+      "biodegradable": false
+    },
+    "descuento": {
+      "activo": false,
+      "porcentaje": 7
+    }
+  },
+  {
+    "nombre": "Lámpara solar 24",
+    "categoria": "Hogar sostenible",
+    "precio": 105639,
+    "stock": 421,
+    "proveedor": "GreenPlanet SAS",
+    "valoracion": 3.8,
+    "fecha_ingreso": "2025-02-15",
+    "caracteristicas": {
+      "color": "blanco",
+      "material": "bambú",
+      "biodegradable": true
+    },
+    "descuento": {
+      "activo": false,
+      "porcentaje": 6
+    }
+  },
+  {
+    "nombre": "Cuaderno reciclado 25",
+    "categoria": "Oficina ecológica",
+    "precio": 91896,
+    "stock": 380,
+    "proveedor": "VidaVerde Co.",
+    "valoracion": 3.5,
+    "fecha_ingreso": "2025-04-26",
+    "caracteristicas": {
+      "color": "marrón",
+      "material": "algodón orgánico",
+      "biodegradable": true
+    },
+    "descuento": {
+      "activo": false,
+      "porcentaje": 5
+    }
+  },
+  {
+    "nombre": "Pitillo de acero 26",
+    "categoria": "Oficina ecológica",
+    "precio": 97347,
+    "stock": 174,
+    "proveedor": "GreenPlanet SAS",
+    "valoracion": 4.1,
+    "fecha_ingreso": "2025-05-19",
+    "caracteristicas": {
+      "color": "verde",
+      "material": "algodón orgánico",
+      "biodegradable": false
+    },
+    "descuento": {
+      "activo": true,
+      "porcentaje": 5
+    }
+  },
+  {
+    "nombre": "Bicicleta eléctrica 27",
+    "categoria": "Cocina sostenible",
+    "precio": 71869,
+    "stock": 153,
+    "proveedor": "EcoMundo Ltda.",
+    "valoracion": 5.0,
+    "fecha_ingreso": "2025-06-16",
+    "caracteristicas": {
+      "color": "marrón",
+      "material": "bioplástico",
+      "biodegradable": true
+    },
+    "descuento": {
+      "activo": true,
+      "porcentaje": 6
+    }
+  },
+  {
+    "nombre": "Pitillo de acero 28",
+    "categoria": "Higiene personal",
+    "precio": 63613,
+    "stock": 379,
+    "proveedor": "NaturalEco Ltda.",
+    "valoracion": 3.6,
+    "fecha_ingreso": "2025-09-11",
+    "caracteristicas": {
+      "color": "azul",
+      "material": "acero inoxidable",
+      "biodegradable": true
+    },
+    "descuento": {
+      "activo": true,
+      "porcentaje": 18
+    }
+  },
+  {
+    "nombre": "Taza térmica 29",
+    "categoria": "Movilidad verde",
+    "precio": 68469,
+    "stock": 45,
+    "proveedor": "NaturalEco Ltda.",
+    "valoracion": 3.7,
+    "fecha_ingreso": "2025-05-08",
+    "caracteristicas": {
+      "color": "marrón",
+      "material": "bioplástico",
+      "biodegradable": false
+    },
+    "descuento": {
+      "activo": true,
+      "porcentaje": 6
+    }
+  },
+  {
+    "nombre": "Taza térmica 30",
+    "categoria": "Oficina ecológica",
+    "precio": 31304,
+    "stock": 83,
+    "proveedor": "VidaVerde Co.",
+    "valoracion": 3.8,
+    "fecha_ingreso": "2025-07-08",
+    "caracteristicas": {
+      "color": "beige",
+      "material": "bambú",
+      "biodegradable": false
+    },
+    "descuento": {
+      "activo": false,
+      "porcentaje": 9
+    }
+  },
+  {
+    "nombre": "Cepillo dental 31",
+    "categoria": "Cocina sostenible",
+    "precio": 123775,
+    "stock": 139,
+    "proveedor": "VidaVerde Co.",
+    "valoracion": 3.6,
+    "fecha_ingreso": "2025-05-04",
+    "caracteristicas": {
+      "color": "azul",
+      "material": "vidrio reciclado",
+      "biodegradable": true
+    },
+    "descuento": {
+      "activo": false,
+      "porcentaje": 10
+    }
+  },
+  {
+    "nombre": "Toalla de algodón orgánico 32",
+    "categoria": "Higiene personal",
+    "precio": 135819,
+    "stock": 258,
+    "proveedor": "EcoMundo Ltda.",
+    "valoracion": 4.1,
+    "fecha_ingreso": "2025-05-08",
+    "caracteristicas": {
+      "color": "plateado",
+      "material": "acero inoxidable",
+      "biodegradable": false
+    },
+    "descuento": {
+      "activo": true,
+      "porcentaje": 7
+    }
+  },
+  {
+    "nombre": "Bolsa ecológica 33",
+    "categoria": "Oficina ecológica",
+    "precio": 78955,
+    "stock": 463,
+    "proveedor": "VidaVerde Co.",
+    "valoracion": 4.1,
+    "fecha_ingreso": "2025-02-27",
+    "caracteristicas": {
+      "color": "beige",
+      "material": "algodón orgánico",
+      "biodegradable": true
+    },
+    "descuento": {
+      "activo": true,
+      "porcentaje": 11
+    }
+  },
+  {
+    "nombre": "Jabón orgánico 34",
+    "categoria": "Movilidad verde",
+    "precio": 69312,
+    "stock": 61,
+    "proveedor": "EcoMundo Ltda.",
+    "valoracion": 3.9,
+    "fecha_ingreso": "2025-10-07",
+    "caracteristicas": {
+      "color": "verde",
+      "material": "bioplástico",
+      "biodegradable": false
+    },
+    "descuento": {
+      "activo": true,
+      "porcentaje": 6
+    }
+  },
+  {
+    "nombre": "Jabón orgánico 35",
+    "categoria": "Movilidad verde",
+    "precio": 133626,
+    "stock": 124,
+    "proveedor": "EcoProveedores S.A.",
+    "valoracion": 4.2,
+    "fecha_ingreso": "2025-10-26",
+    "caracteristicas": {
+      "color": "plateado",
+      "material": "acero inoxidable",
+      "biodegradable": true
+    },
+    "descuento": {
+      "activo": false,
+      "porcentaje": 9
+    }
+  },
+  {
+    "nombre": "Toalla de algodón orgánico 36",
+    "categoria": "Hogar sostenible",
+    "precio": 62142,
+    "stock": 71,
+    "proveedor": "EcoMundo Ltda.",
+    "valoracion": 4.7,
+    "fecha_ingreso": "2025-06-17",
+    "caracteristicas": {
+      "color": "verde",
+      "material": "algodón orgánico",
+      "biodegradable": true
+    },
+    "descuento": {
+      "activo": true,
+      "porcentaje": 2
+    }
+  },
+  {
+    "nombre": "Jabón orgánico 37",
+    "categoria": "Movilidad verde",
+    "precio": 36041,
+    "stock": 226,
+    "proveedor": "VidaVerde Co.",
+    "valoracion": 5.0,
+    "fecha_ingreso": "2025-03-22",
+    "caracteristicas": {
+      "color": "plateado",
+      "material": "vidrio reciclado",
+      "biodegradable": true
+    },
+    "descuento": {
+      "activo": false,
+      "porcentaje": 5
+    }
+  },
+  {
+    "nombre": "Taza térmica 38",
+    "categoria": "Oficina ecológica",
+    "precio": 74838,
+    "stock": 153,
+    "proveedor": "GreenPlanet SAS",
+    "valoracion": 5.0,
+    "fecha_ingreso": "2025-08-01",
+    "caracteristicas": {
+      "color": "verde",
+      "material": "bambú",
+      "biodegradable": false
+    },
+    "descuento": {
+      "activo": false,
+      "porcentaje": 12
+    }
+  },
+  {
+    "nombre": "Bicicleta eléctrica 39",
+    "categoria": "Cocina sostenible",
+    "precio": 19301,
+    "stock": 384,
+    "proveedor": "NaturalEco Ltda.",
+    "valoracion": 4.1,
+    "fecha_ingreso": "2025-02-04",
+    "caracteristicas": {
+      "color": "verde",
+      "material": "acero inoxidable",
+      "biodegradable": false
+    },
+    "descuento": {
+      "activo": false,
+      "porcentaje": 19
+    }
+  },
+  {
+    "nombre": "Bicicleta eléctrica 40",
+    "categoria": "Higiene personal",
+    "precio": 49026,
+    "stock": 211,
+    "proveedor": "GreenPlanet SAS",
+    "valoracion": 4.1,
+    "fecha_ingreso": "2025-02-10",
+    "caracteristicas": {
+      "color": "azul",
+      "material": "acero inoxidable",
+      "biodegradable": false
+    },
+    "descuento": {
+      "activo": false,
+      "porcentaje": 1
+    }
+  },
+  {
+    "nombre": "Cepillo dental 41",
+    "categoria": "Movilidad verde",
+    "precio": 98551,
+    "stock": 191,
+    "proveedor": "VidaVerde Co.",
+    "valoracion": 4.3,
+    "fecha_ingreso": "2025-07-09",
+    "caracteristicas": {
+      "color": "plateado",
+      "material": "algodón orgánico",
+      "biodegradable": true
+    },
+    "descuento": {
+      "activo": true,
+      "porcentaje": 4
+    }
+  },
+  {
+    "nombre": "Cuaderno reciclado 42",
+    "categoria": "Oficina ecológica",
+    "precio": 115392,
+    "stock": 62,
+    "proveedor": "GreenPlanet SAS",
+    "valoracion": 4.9,
+    "fecha_ingreso": "2025-08-31",
+    "caracteristicas": {
+      "color": "verde",
+      "material": "acero inoxidable",
+      "biodegradable": false
+    },
+    "descuento": {
+      "activo": false,
+      "porcentaje": 2
+    }
+  },
+  {
+    "nombre": "Taza térmica 43",
+    "categoria": "Movilidad verde",
+    "precio": 58914,
+    "stock": 269,
+    "proveedor": "GreenPlanet SAS",
+    "valoracion": 4.2,
+    "fecha_ingreso": "2025-07-08",
+    "caracteristicas": {
+      "color": "azul",
+      "material": "algodón orgánico",
+      "biodegradable": true
+    },
+    "descuento": {
+      "activo": false,
+      "porcentaje": 17
+    }
+  },
+  {
+    "nombre": "Botella reutilizable 44",
+    "categoria": "Oficina ecológica",
+    "precio": 55379,
+    "stock": 142,
+    "proveedor": "EcoProveedores S.A.",
+    "valoracion": 4.5,
+    "fecha_ingreso": "2025-05-31",
+    "caracteristicas": {
+      "color": "verde",
+      "material": "bambú",
+      "biodegradable": false
+    },
+    "descuento": {
+      "activo": true,
+      "porcentaje": 6
+    }
+  },
+  {
+    "nombre": "Bolsa ecológica 45",
+    "categoria": "Higiene personal",
+    "precio": 44308,
+    "stock": 169,
+    "proveedor": "GreenPlanet SAS",
+    "valoracion": 3.7,
+    "fecha_ingreso": "2025-01-29",
+    "caracteristicas": {
+      "color": "beige",
+      "material": "bioplástico",
+      "biodegradable": false
+    },
+    "descuento": {
+      "activo": false,
+      "porcentaje": 17
+    }
+  },
+  {
+    "nombre": "Bicicleta eléctrica 46",
+    "categoria": "Movilidad verde",
+    "precio": 101982,
+    "stock": 282,
+    "proveedor": "GreenPlanet SAS",
+    "valoracion": 3.8,
+    "fecha_ingreso": "2025-06-20",
+    "caracteristicas": {
+      "color": "verde",
+      "material": "bambú",
+      "biodegradable": true
+    },
+    "descuento": {
+      "activo": true,
+      "porcentaje": 15
+    }
+  },
+  {
+    "nombre": "Toalla de algodón orgánico 47",
+    "categoria": "Cocina sostenible",
+    "precio": 127976,
+    "stock": 223,
+    "proveedor": "EcoProveedores S.A.",
+    "valoracion": 4.0,
+    "fecha_ingreso": "2025-04-21",
+    "caracteristicas": {
+      "color": "azul",
+      "material": "bioplástico",
+      "biodegradable": false
+    },
+    "descuento": {
+      "activo": false,
+      "porcentaje": 8
+    }
+  },
+  {
+    "nombre": "Jabón orgánico 48",
+    "categoria": "Movilidad verde",
+    "precio": 52571,
+    "stock": 334,
+    "proveedor": "EcoProveedores S.A.",
+    "valoracion": 4.3,
+    "fecha_ingreso": "2025-06-16",
+    "caracteristicas": {
+      "color": "azul",
+      "material": "bambú",
+      "biodegradable": true
+    },
+    "descuento": {
+      "activo": false,
+      "porcentaje": 13
+    }
+  },
+  {
+    "nombre": "Pitillo de acero 49",
+    "categoria": "Hogar sostenible",
+    "precio": 98248,
+    "stock": 426,
+    "proveedor": "EcoProveedores S.A.",
+    "valoracion": 3.9,
+    "fecha_ingreso": "2025-03-21",
+    "caracteristicas": {
+      "color": "beige",
+      "material": "acero inoxidable",
+      "biodegradable": true
+    },
+    "descuento": {
+      "activo": true,
+      "porcentaje": 13
+    }
+  },
+  {
+    "nombre": "Cepillo dental 50",
+    "categoria": "Higiene personal",
+    "precio": 131333,
+    "stock": 195,
+    "proveedor": "VidaVerde Co.",
+    "valoracion": 4.9,
+    "fecha_ingreso": "2025-09-03",
+    "caracteristicas": {
+      "color": "marrón",
+      "material": "vidrio reciclado",
+      "biodegradable": false
+    },
+    "descuento": {
+      "activo": false,
+      "porcentaje": 12
+    }
+  },
+  {
+    "nombre": "Cuaderno reciclado 51",
+    "categoria": "Oficina ecológica",
+    "precio": 74239,
+    "stock": 65,
+    "proveedor": "VidaVerde Co.",
+    "valoracion": 4.8,
+    "fecha_ingreso": "2025-07-29",
+    "caracteristicas": {
+      "color": "azul",
+      "material": "acero inoxidable",
+      "biodegradable": true
+    },
+    "descuento": {
+      "activo": false,
+      "porcentaje": 17
+    }
+  },
+  {
+    "nombre": "Jabón orgánico 52",
+    "categoria": "Higiene personal",
+    "precio": 98916,
+    "stock": 68,
+    "proveedor": "GreenPlanet SAS",
+    "valoracion": 4.1,
+    "fecha_ingreso": "2025-03-08",
+    "caracteristicas": {
+      "color": "azul",
+      "material": "acero inoxidable",
+      "biodegradable": false
+    },
+    "descuento": {
+      "activo": false,
+      "porcentaje": 1
+    }
+  },
+  {
+    "nombre": "Jabón orgánico 53",
+    "categoria": "Oficina ecológica",
+    "precio": 127097,
+    "stock": 234,
+    "proveedor": "EcoMundo Ltda.",
+    "valoracion": 3.8,
+    "fecha_ingreso": "2025-09-16",
+    "caracteristicas": {
+      "color": "marrón",
+      "material": "vidrio reciclado",
+      "biodegradable": false
+    },
+    "descuento": {
+      "activo": true,
+      "porcentaje": 12
+    }
+  },
+  {
+    "nombre": "Botella reutilizable 54",
+    "categoria": "Cocina sostenible",
+    "precio": 148496,
+    "stock": 244,
+    "proveedor": "EcoProveedores S.A.",
+    "valoracion": 3.7,
+    "fecha_ingreso": "2025-06-06",
+    "caracteristicas": {
+      "color": "blanco",
+      "material": "algodón orgánico",
+      "biodegradable": true
+    },
+    "descuento": {
+      "activo": false,
+      "porcentaje": 8
+    }
+  },
+  {
+    "nombre": "Botella reutilizable 55",
+    "categoria": "Oficina ecológica",
+    "precio": 63046,
+    "stock": 43,
+    "proveedor": "VidaVerde Co.",
+    "valoracion": 4.3,
+    "fecha_ingreso": "2025-03-11",
+    "caracteristicas": {
+      "color": "plateado",
+      "material": "acero inoxidable",
+      "biodegradable": false
+    },
+    "descuento": {
+      "activo": false,
+      "porcentaje": 0
+    }
+  },
+  {
+    "nombre": "Cuaderno reciclado 56",
+    "categoria": "Cocina sostenible",
+    "precio": 140376,
+    "stock": 128,
+    "proveedor": "EcoProveedores S.A.",
+    "valoracion": 3.8,
+    "fecha_ingreso": "2025-10-21",
+    "caracteristicas": {
+      "color": "verde",
+      "material": "acero inoxidable",
+      "biodegradable": true
+    },
+    "descuento": {
+      "activo": false,
+      "porcentaje": 4
+    }
+  },
+  {
+    "nombre": "Lámpara solar 57",
+    "categoria": "Movilidad verde",
+    "precio": 109365,
+    "stock": 26,
+    "proveedor": "VidaVerde Co.",
+    "valoracion": 4.5,
+    "fecha_ingreso": "2025-02-25",
+    "caracteristicas": {
+      "color": "azul",
+      "material": "algodón orgánico",
+      "biodegradable": false
+    },
+    "descuento": {
+      "activo": true,
+      "porcentaje": 16
+    }
+  },
+  {
+    "nombre": "Bicicleta eléctrica 58",
+    "categoria": "Oficina ecológica",
+    "precio": 39276,
+    "stock": 487,
+    "proveedor": "EcoProveedores S.A.",
+    "valoracion": 4.2,
+    "fecha_ingreso": "2025-01-08",
+    "caracteristicas": {
+      "color": "beige",
+      "material": "vidrio reciclado",
+      "biodegradable": false
+    },
+    "descuento": {
+      "activo": false,
+      "porcentaje": 14
+    }
+  },
+  {
+    "nombre": "Botella reutilizable 59",
+    "categoria": "Movilidad verde",
+    "precio": 19070,
+    "stock": 85,
+    "proveedor": "EcoProveedores S.A.",
+    "valoracion": 4.0,
+    "fecha_ingreso": "2025-08-15",
+    "caracteristicas": {
+      "color": "azul",
+      "material": "acero inoxidable",
+      "biodegradable": true
+    },
+    "descuento": {
+      "activo": false,
+      "porcentaje": 5
+    }
+  },
+  {
+    "nombre": "Botella reutilizable 60",
+    "categoria": "Hogar sostenible",
+    "precio": 52634,
+    "stock": 228,
+    "proveedor": "EcoProveedores S.A.",
+    "valoracion": 3.8,
+    "fecha_ingreso": "2025-03-29",
+    "caracteristicas": {
+      "color": "azul",
+      "material": "bambú",
+      "biodegradable": true
+    },
+    "descuento": {
+      "activo": true,
+      "porcentaje": 11
+    }
+  },
+  {
+    "nombre": "Cuaderno reciclado 61",
+    "categoria": "Oficina ecológica",
+    "precio": 56090,
+    "stock": 418,
+    "proveedor": "VidaVerde Co.",
+    "valoracion": 3.7,
+    "fecha_ingreso": "2025-05-17",
+    "caracteristicas": {
+      "color": "blanco",
+      "material": "acero inoxidable",
+      "biodegradable": false
+    },
+    "descuento": {
+      "activo": true,
+      "porcentaje": 5
+    }
+  },
+  {
+    "nombre": "Bicicleta eléctrica 62",
+    "categoria": "Cocina sostenible",
+    "precio": 79209,
+    "stock": 77,
+    "proveedor": "NaturalEco Ltda.",
+    "valoracion": 4.0,
+    "fecha_ingreso": "2025-05-23",
+    "caracteristicas": {
+      "color": "blanco",
+      "material": "acero inoxidable",
+      "biodegradable": true
+    },
+    "descuento": {
+      "activo": true,
+      "porcentaje": 4
+    }
+  },
+  {
+    "nombre": "Bolsa ecológica 63",
+    "categoria": "Hogar sostenible",
+    "precio": 71681,
+    "stock": 322,
+    "proveedor": "EcoMundo Ltda.",
+    "valoracion": 4.2,
+    "fecha_ingreso": "2025-08-28",
+    "caracteristicas": {
+      "color": "blanco",
+      "material": "bambú",
+      "biodegradable": false
+    },
+    "descuento": {
+      "activo": false,
+      "porcentaje": 10
+    }
+  },
+  {
+    "nombre": "Taza térmica 64",
+    "categoria": "Cocina sostenible",
+    "precio": 146162,
+    "stock": 258,
+    "proveedor": "NaturalEco Ltda.",
+    "valoracion": 4.3,
+    "fecha_ingreso": "2025-09-30",
+    "caracteristicas": {
+      "color": "verde",
+      "material": "bioplástico",
+      "biodegradable": true
+    },
+    "descuento": {
+      "activo": true,
+      "porcentaje": 16
+    }
+  },
+  {
+    "nombre": "Bicicleta eléctrica 65",
+    "categoria": "Hogar sostenible",
+    "precio": 146936,
+    "stock": 464,
+    "proveedor": "EcoProveedores S.A.",
+    "valoracion": 4.3,
+    "fecha_ingreso": "2025-07-31",
+    "caracteristicas": {
+      "color": "azul",
+      "material": "acero inoxidable",
+      "biodegradable": false
+    },
+    "descuento": {
+      "activo": true,
+      "porcentaje": 8
+    }
+  },
+  {
+    "nombre": "Botella reutilizable 66",
+    "categoria": "Movilidad verde",
+    "precio": 102343,
+    "stock": 401,
+    "proveedor": "NaturalEco Ltda.",
+    "valoracion": 4.4,
+    "fecha_ingreso": "2025-08-19",
+    "caracteristicas": {
+      "color": "marrón",
+      "material": "vidrio reciclado",
+      "biodegradable": true
+    },
+    "descuento": {
+      "activo": false,
+      "porcentaje": 2
+    }
+  },
+  {
+    "nombre": "Pitillo de acero 67",
+    "categoria": "Higiene personal",
+    "precio": 11609,
+    "stock": 64,
+    "proveedor": "NaturalEco Ltda.",
+    "valoracion": 4.3,
+    "fecha_ingreso": "2025-10-26",
+    "caracteristicas": {
+      "color": "beige",
+      "material": "vidrio reciclado",
+      "biodegradable": true
+    },
+    "descuento": {
+      "activo": true,
+      "porcentaje": 4
+    }
+  },
+  {
+    "nombre": "Toalla de algodón orgánico 68",
+    "categoria": "Cocina sostenible",
+    "precio": 43480,
+    "stock": 361,
+    "proveedor": "NaturalEco Ltda.",
+    "valoracion": 4.5,
+    "fecha_ingreso": "2025-09-19",
+    "caracteristicas": {
+      "color": "marrón",
+      "material": "acero inoxidable",
+      "biodegradable": true
+    },
+    "descuento": {
+      "activo": false,
+      "porcentaje": 10
+    }
+  },
+  {
+    "nombre": "Cepillo dental 69",
+    "categoria": "Cocina sostenible",
+    "precio": 53799,
+    "stock": 322,
+    "proveedor": "GreenPlanet SAS",
+    "valoracion": 3.8,
+    "fecha_ingreso": "2025-07-29",
+    "caracteristicas": {
+      "color": "plateado",
+      "material": "vidrio reciclado",
+      "biodegradable": true
+    },
+    "descuento": {
+      "activo": false,
+      "porcentaje": 11
+    }
+  },
+  {
+    "nombre": "Bicicleta eléctrica 70",
+    "categoria": "Hogar sostenible",
+    "precio": 118335,
+    "stock": 447,
+    "proveedor": "VidaVerde Co.",
+    "valoracion": 4.4,
+    "fecha_ingreso": "2025-07-15",
+    "caracteristicas": {
+      "color": "plateado",
+      "material": "bambú",
+      "biodegradable": true
+    },
+    "descuento": {
+      "activo": false,
+      "porcentaje": 3
+    }
+  },
+  {
+    "nombre": "Jabón orgánico 71",
+    "categoria": "Oficina ecológica",
+    "precio": 17904,
+    "stock": 341,
+    "proveedor": "NaturalEco Ltda.",
+    "valoracion": 4.5,
+    "fecha_ingreso": "2025-04-29",
+    "caracteristicas": {
+      "color": "beige",
+      "material": "bambú",
+      "biodegradable": true
+    },
+    "descuento": {
+      "activo": false,
+      "porcentaje": 2
+    }
+  },
+  {
+    "nombre": "Pitillo de acero 72",
+    "categoria": "Cocina sostenible",
+    "precio": 50173,
+    "stock": 335,
+    "proveedor": "NaturalEco Ltda.",
+    "valoracion": 4.8,
+    "fecha_ingreso": "2025-07-10",
+    "caracteristicas": {
+      "color": "marrón",
+      "material": "bioplástico",
+      "biodegradable": false
+    },
+    "descuento": {
+      "activo": true,
+      "porcentaje": 16
+    }
+  },
+  {
+    "nombre": "Cepillo dental 73",
+    "categoria": "Movilidad verde",
+    "precio": 127248,
+    "stock": 428,
+    "proveedor": "NaturalEco Ltda.",
+    "valoracion": 4.1,
+    "fecha_ingreso": "2025-04-24",
+    "caracteristicas": {
+      "color": "azul",
+      "material": "algodón orgánico",
+      "biodegradable": false
+    },
+    "descuento": {
+      "activo": false,
+      "porcentaje": 10
+    }
+  },
+  {
+    "nombre": "Botella reutilizable 74",
+    "categoria": "Higiene personal",
+    "precio": 103809,
+    "stock": 500,
+    "proveedor": "GreenPlanet SAS",
+    "valoracion": 4.4,
+    "fecha_ingreso": "2025-08-25",
+    "caracteristicas": {
+      "color": "beige",
+      "material": "vidrio reciclado",
+      "biodegradable": false
+    },
+    "descuento": {
+      "activo": true,
+      "porcentaje": 8
+    }
+  },
+  {
+    "nombre": "Pitillo de acero 75",
+    "categoria": "Movilidad verde",
+    "precio": 117790,
+    "stock": 392,
+    "proveedor": "EcoMundo Ltda.",
+    "valoracion": 3.8,
+    "fecha_ingreso": "2025-09-27",
+    "caracteristicas": {
+      "color": "verde",
+      "material": "algodón orgánico",
+      "biodegradable": false
+    },
+    "descuento": {
+      "activo": true,
+      "porcentaje": 15
+    }
+  },
+  {
+    "nombre": "Cepillo dental 76",
+    "categoria": "Higiene personal",
+    "precio": 68488,
+    "stock": 221,
+    "proveedor": "EcoMundo Ltda.",
+    "valoracion": 3.9,
+    "fecha_ingreso": "2025-02-22",
+    "caracteristicas": {
+      "color": "blanco",
+      "material": "bambú",
+      "biodegradable": true
+    },
+    "descuento": {
+      "activo": true,
+      "porcentaje": 14
+    }
+  },
+  {
+    "nombre": "Taza térmica 77",
+    "categoria": "Oficina ecológica",
+    "precio": 138548,
+    "stock": 62,
+    "proveedor": "EcoProveedores S.A.",
+    "valoracion": 4.7,
+    "fecha_ingreso": "2025-02-20",
+    "caracteristicas": {
+      "color": "azul",
+      "material": "vidrio reciclado",
+      "biodegradable": false
+    },
+    "descuento": {
+      "activo": true,
+      "porcentaje": 11
+    }
+  },
+  {
+    "nombre": "Lámpara solar 78",
+    "categoria": "Oficina ecológica",
+    "precio": 85981,
+    "stock": 184,
+    "proveedor": "GreenPlanet SAS",
+    "valoracion": 4.4,
+    "fecha_ingreso": "2025-06-20",
+    "caracteristicas": {
+      "color": "blanco",
+      "material": "algodón orgánico",
+      "biodegradable": true
+    },
+    "descuento": {
+      "activo": false,
+      "porcentaje": 0
+    }
+  },
+  {
+    "nombre": "Taza térmica 79",
+    "categoria": "Movilidad verde",
+    "precio": 104387,
+    "stock": 18,
+    "proveedor": "EcoProveedores S.A.",
+    "valoracion": 4.4,
+    "fecha_ingreso": "2025-09-01",
+    "caracteristicas": {
+      "color": "azul",
+      "material": "algodón orgánico",
+      "biodegradable": true
+    },
+    "descuento": {
+      "activo": true,
+      "porcentaje": 8
+    }
+  },
+  {
+    "nombre": "Toalla de algodón orgánico 80",
+    "categoria": "Hogar sostenible",
+    "precio": 36047,
+    "stock": 101,
+    "proveedor": "EcoMundo Ltda.",
+    "valoracion": 4.1,
+    "fecha_ingreso": "2025-09-21",
+    "caracteristicas": {
+      "color": "verde",
+      "material": "algodón orgánico",
+      "biodegradable": false
+    },
+    "descuento": {
+      "activo": true,
+      "porcentaje": 17
+    }
+  },
+  {
+    "nombre": "Botella reutilizable 81",
+    "categoria": "Oficina ecológica",
+    "precio": 138570,
+    "stock": 496,
+    "proveedor": "EcoMundo Ltda.",
+    "valoracion": 3.7,
+    "fecha_ingreso": "2025-06-30",
+    "caracteristicas": {
+      "color": "azul",
+      "material": "bioplástico",
+      "biodegradable": true
+    },
+    "descuento": {
+      "activo": true,
+      "porcentaje": 19
+    }
+  },
+  {
+    "nombre": "Lámpara solar 82",
+    "categoria": "Higiene personal",
+    "precio": 40814,
+    "stock": 153,
+    "proveedor": "VidaVerde Co.",
+    "valoracion": 3.7,
+    "fecha_ingreso": "2025-06-03",
+    "caracteristicas": {
+      "color": "verde",
+      "material": "acero inoxidable",
+      "biodegradable": false
+    },
+    "descuento": {
+      "activo": false,
+      "porcentaje": 2
+    }
+  },
+  {
+    "nombre": "Bicicleta eléctrica 83",
+    "categoria": "Hogar sostenible",
+    "precio": 17309,
+    "stock": 176,
+    "proveedor": "EcoProveedores S.A.",
+    "valoracion": 4.8,
+    "fecha_ingreso": "2025-10-14",
+    "caracteristicas": {
+      "color": "marrón",
+      "material": "bioplástico",
+      "biodegradable": true
+    },
+    "descuento": {
+      "activo": false,
+      "porcentaje": 3
+    }
+  },
+  {
+    "nombre": "Toalla de algodón orgánico 84",
+    "categoria": "Cocina sostenible",
+    "precio": 10056,
+    "stock": 96,
+    "proveedor": "EcoProveedores S.A.",
+    "valoracion": 4.1,
+    "fecha_ingreso": "2025-08-31",
+    "caracteristicas": {
+      "color": "blanco",
+      "material": "vidrio reciclado",
+      "biodegradable": false
+    },
+    "descuento": {
+      "activo": true,
+      "porcentaje": 5
+    }
+  },
+  {
+    "nombre": "Cuaderno reciclado 85",
+    "categoria": "Higiene personal",
+    "precio": 30471,
+    "stock": 222,
+    "proveedor": "EcoMundo Ltda.",
+    "valoracion": 4.1,
+    "fecha_ingreso": "2025-01-17",
+    "caracteristicas": {
+      "color": "verde",
+      "material": "bioplástico",
+      "biodegradable": true
+    },
+    "descuento": {
+      "activo": false,
+      "porcentaje": 15
+    }
+  },
+  {
+    "nombre": "Bicicleta eléctrica 86",
+    "categoria": "Hogar sostenible",
+    "precio": 38948,
+    "stock": 176,
+    "proveedor": "NaturalEco Ltda.",
+    "valoracion": 4.1,
+    "fecha_ingreso": "2025-02-16",
+    "caracteristicas": {
+      "color": "beige",
+      "material": "vidrio reciclado",
+      "biodegradable": true
+    },
+    "descuento": {
+      "activo": false,
+      "porcentaje": 9
+    }
+  },
+  {
+    "nombre": "Cuaderno reciclado 87",
+    "categoria": "Higiene personal",
+    "precio": 75073,
+    "stock": 428,
+    "proveedor": "GreenPlanet SAS",
+    "valoracion": 4.7,
+    "fecha_ingreso": "2025-10-09",
+    "caracteristicas": {
+      "color": "azul",
+      "material": "vidrio reciclado",
+      "biodegradable": true
+    },
+    "descuento": {
+      "activo": false,
+      "porcentaje": 15
+    }
+  },
+  {
+    "nombre": "Taza térmica 88",
+    "categoria": "Oficina ecológica",
+    "precio": 142698,
+    "stock": 458,
+    "proveedor": "GreenPlanet SAS",
+    "valoracion": 5.0,
+    "fecha_ingreso": "2025-07-28",
+    "caracteristicas": {
+      "color": "plateado",
+      "material": "bioplástico",
+      "biodegradable": false
+    },
+    "descuento": {
+      "activo": true,
+      "porcentaje": 10
+    }
+  },
+  {
+    "nombre": "Bolsa ecológica 89",
+    "categoria": "Oficina ecológica",
+    "precio": 121529,
+    "stock": 179,
+    "proveedor": "EcoProveedores S.A.",
+    "valoracion": 4.6,
+    "fecha_ingreso": "2025-05-22",
+    "caracteristicas": {
+      "color": "blanco",
+      "material": "bioplástico",
+      "biodegradable": false
+    },
+    "descuento": {
+      "activo": false,
+      "porcentaje": 20
+    }
+  },
+  {
+    "nombre": "Cuaderno reciclado 90",
+    "categoria": "Hogar sostenible",
+    "precio": 110623,
+    "stock": 351,
+    "proveedor": "EcoProveedores S.A.",
+    "valoracion": 3.8,
+    "fecha_ingreso": "2025-09-12",
+    "caracteristicas": {
+      "color": "plateado",
+      "material": "acero inoxidable",
+      "biodegradable": false
+    },
+    "descuento": {
+      "activo": false,
+      "porcentaje": 6
+    }
+  },
+  {
+    "nombre": "Toalla de algodón orgánico 91",
+    "categoria": "Hogar sostenible",
+    "precio": 96238,
+    "stock": 314,
+    "proveedor": "EcoMundo Ltda.",
+    "valoracion": 4.8,
+    "fecha_ingreso": "2025-05-24",
+    "caracteristicas": {
+      "color": "marrón",
+      "material": "acero inoxidable",
+      "biodegradable": true
+    },
+    "descuento": {
+      "activo": false,
+      "porcentaje": 2
+    }
+  },
+  {
+    "nombre": "Taza térmica 92",
+    "categoria": "Hogar sostenible",
+    "precio": 49280,
+    "stock": 391,
+    "proveedor": "EcoMundo Ltda.",
+    "valoracion": 3.9,
+    "fecha_ingreso": "2025-07-28",
+    "caracteristicas": {
+      "color": "plateado",
+      "material": "bioplástico",
+      "biodegradable": false
+    },
+    "descuento": {
+      "activo": false,
+      "porcentaje": 11
+    }
+  },
+  {
+    "nombre": "Taza térmica 93",
+    "categoria": "Movilidad verde",
+    "precio": 95850,
+    "stock": 466,
+    "proveedor": "EcoMundo Ltda.",
+    "valoracion": 4.2,
+    "fecha_ingreso": "2025-08-08",
+    "caracteristicas": {
+      "color": "azul",
+      "material": "bambú",
+      "biodegradable": true
+    },
+    "descuento": {
+      "activo": false,
+      "porcentaje": 19
+    }
+  },
+  {
+    "nombre": "Toalla de algodón orgánico 94",
+    "categoria": "Higiene personal",
+    "precio": 99595,
+    "stock": 101,
+    "proveedor": "VidaVerde Co.",
+    "valoracion": 4.7,
+    "fecha_ingreso": "2025-04-01",
+    "caracteristicas": {
+      "color": "marrón",
+      "material": "acero inoxidable",
+      "biodegradable": false
+    },
+    "descuento": {
+      "activo": true,
+      "porcentaje": 9
+    }
+  },
+  {
+    "nombre": "Taza térmica 95",
+    "categoria": "Higiene personal",
+    "precio": 129308,
+    "stock": 469,
+    "proveedor": "VidaVerde Co.",
+    "valoracion": 4.6,
+    "fecha_ingreso": "2025-03-09",
+    "caracteristicas": {
+      "color": "marrón",
+      "material": "vidrio reciclado",
+      "biodegradable": false
+    },
+    "descuento": {
+      "activo": true,
+      "porcentaje": 13
+    }
+  },
+  {
+    "nombre": "Lámpara solar 96",
+    "categoria": "Movilidad verde",
+    "precio": 112589,
+    "stock": 122,
+    "proveedor": "EcoProveedores S.A.",
+    "valoracion": 4.2,
+    "fecha_ingreso": "2025-06-10",
+    "caracteristicas": {
+      "color": "plateado",
+      "material": "algodón orgánico",
+      "biodegradable": false
+    },
+    "descuento": {
+      "activo": false,
+      "porcentaje": 9
+    }
+  },
+  {
+    "nombre": "Jabón orgánico 97",
+    "categoria": "Oficina ecológica",
+    "precio": 54954,
+    "stock": 19,
+    "proveedor": "EcoProveedores S.A.",
+    "valoracion": 4.3,
+    "fecha_ingreso": "2025-06-28",
+    "caracteristicas": {
+      "color": "verde",
+      "material": "vidrio reciclado",
+      "biodegradable": false
+    },
+    "descuento": {
+      "activo": false,
+      "porcentaje": 11
+    }
+  },
+  {
+    "nombre": "Bolsa ecológica 98",
+    "categoria": "Oficina ecológica",
+    "precio": 12869,
+    "stock": 174,
+    "proveedor": "GreenPlanet SAS",
+    "valoracion": 3.6,
+    "fecha_ingreso": "2025-01-31",
+    "caracteristicas": {
+      "color": "verde",
+      "material": "acero inoxidable",
+      "biodegradable": true
+    },
+    "descuento": {
+      "activo": true,
+      "porcentaje": 9
+    }
+  },
+  {
+    "nombre": "Bolsa ecológica 99",
+    "categoria": "Higiene personal",
+    "precio": 114435,
+    "stock": 386,
+    "proveedor": "NaturalEco Ltda.",
+    "valoracion": 3.5,
+    "fecha_ingreso": "2025-10-15",
+    "caracteristicas": {
+      "color": "blanco",
+      "material": "algodón orgánico",
+      "biodegradable": true
+    },
+    "descuento": {
+      "activo": false,
+      "porcentaje": 6
+    }
+  },
+  {
+    "nombre": "Bicicleta eléctrica 100",
+    "categoria": "Oficina ecológica",
+    "precio": 90460,
+    "stock": 175,
+    "proveedor": "NaturalEco Ltda.",
+    "valoracion": 4.5,
+    "fecha_ingreso": "2025-02-02",
+    "caracteristicas": {
+      "color": "marrón",
+      "material": "bioplástico",
+      "biodegradable": false
+    },
+    "descuento": {
+      "activo": false,
+      "porcentaje": 19
+    }
+  }
+]
