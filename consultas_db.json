@@ -1,0 +1,165 @@
+{
+  "insercion": {
+    "insertOne": {
+      "nombre": "Bolsa ecológica de tela",
+      "categoria": "Accesorios",
+      "precio": 12000,
+      "stock": 80,
+      "proveedor": "EcoProveedores S.A.",
+      "valoracion": 4.6,
+      "fecha_ingreso": "2025-10-10",
+      "caracteristicas": {
+        "color": "verde",
+        "material": "algodón orgánico",
+        "tamaño": "mediana"
+      },
+      "descuento": {
+        "activo": false,
+        "porcentaje": 0
+      }
+    }
+  },
+  "consultas": {
+    "seleccion": [
+      {
+        "find_all": {}
+      },
+      {
+        "find_campos": {
+          "nombre": 1,
+          "precio": 1,
+          "_id": 0
+        }
+      },
+      {
+        "find_precio_mayor": {
+          "precio": {
+            "$gt": 50000
+          }
+        }
+      },
+      {
+        "find_descuento_activo": {
+          "descuento.activo": true
+        }
+      },
+      {
+        "find_categoria_valoracion": {
+          "categoria": "Hogar sostenible",
+          "valoracion": {
+            "$gte": 4.5
+          }
+        }
+      },
+      {
+        "find_stock_rango": {
+          "stock": {
+            "$gte": 50,
+            "$lte": 100
+          }
+        }
+      },
+      {
+        "find_nombre_regex": {
+          "nombre": "/botella/i"
+        }
+      }
+    ]
+  },
+  "actualizaciones": {
+    "updateOne": {
+      "filtro": {
+        "nombre": "Botella reutilizable de acero"
+      },
+      "cambio": {
+        "$set": {
+          "precio": 60000
+        }
+      }
+    },
+    "updateMany": {
+      "filtro": {
+        "categoria": "Hogar sostenible"
+      },
+      "cambio": {
+        "$mul": {
+          "precio": 1.05
+        }
+      }
+    }
+  },
+  "eliminaciones": {
+    "deleteOne": {
+      "nombre": "Bolsa ecológica de tela"
+    },
+    "deleteMany": {
+      "stock": {
+        "$lt": 5
+      }
+    }
+  },
+  "agregaciones": {
+    "productos_por_categoria": [
+      {
+        "$group": {
+          "_id": "$categoria",
+          "totalProductos": {
+            "$sum": 1
+          }
+        }
+      }
+    ],
+    "precio_promedio_categoria": [
+      {
+        "$group": {
+          "_id": "$categoria",
+          "precioPromedio": {
+            "$avg": "$precio"
+          }
+        }
+      }
+    ],
+    "valor_inventario_categoria": [
+      {
+        "$group": {
+          "_id": "$categoria",
+          "valorInventario": {
+            "$sum": {
+              "$multiply": [
+                "$precio",
+                "$stock"
+              ]
+            }
+          }
+        }
+      }
+    ],
+    "promedio_valoracion": [
+      {
+        "$group": {
+          "_id": null,
+          "promedioValoracion": {
+            "$avg": "$valoracion"
+          }
+        }
+      }
+    ],
+    "productos_mas_caros": [
+      {
+        "$sort": {
+          "precio": -1
+        }
+      },
+      {
+        "$limit": 5
+      },
+      {
+        "$project": {
+          "nombre": 1,
+          "precio": 1,
+          "_id": 0
+        }
+      }
+    ]
+  }
+}
